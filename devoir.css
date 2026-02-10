@@ -1,0 +1,93 @@
+body
+{
+    background-color: rgb(216, 234, 251);
+}
+header
+{
+
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    width: 100%;
+    box-sizing: border-box;
+}
+nav ul
+{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+li a
+{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+#home
+ {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+}   
+h1
+{
+    text-align: left;
+
+}
+.heading
+{
+font-size: 50px;
+color: #252424;
+max-width: 600px;
+line-height: 1.2 em;
+}
+.Solut
+{
+color: red;
+font-style: italic;
+box-shadow:  10px 10px aqua;
+}
+.para
+{
+ margin-top: 20px;
+ color: black;
+ max-width: 520px;
+ line-height: 1.6 em;
+ font-size: 16px;
+}
+.img_logo img
+{
+width: 80px;
+}
+.div-lien
+{
+    margin-top: 35px;
+}
+.div-lien a
+{
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    margin-right: 15px;
+    display: inline-block;
+}
+.div-lien a :first-child
+{
+    background-color: rgb(6, 94, 208);
+    color: white;
+}
+.div-lien a :last-child
+{
+    border: 2px solid rgb(6, 94, 208);
+    color:rgb(6, 94, 208) ;
+}
+.photo-femme img{
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    
+}
